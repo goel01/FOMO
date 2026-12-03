@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOMO | RKGIT Campus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>FOMO</h2>
+        <p>RKGIT CAMPUS</p>
+
+        <nav>
+            <button onclick="showPage('home')">Overview</button>
+            <button onclick="showPage('community')">Student Community</button>
+            <button onclick="showPage('discussions')">Discussions & Posts</button>
+            <button onclick="showPage('marketplace')">Marketplace</button>
+            <button onclick="showPage('lost')">Lost & Found</button>
+            <button onclick="showPage('events')">Events & Activities</button>
+            <button onclick="showPage('resources')">Notes & Resources</button>
+            <button onclick="showPage('teams')">Find Teammates</button>
+            <button onclick="showPage('seniors')">Ask Seniors</button>
+        </nav>
+    </aside>
+
+    <main>
+        <header>
+            <span>RKGIT / Campus</span>
+            <span>Welcome, Student ✨</span>
+        </header>
+
+        <section id="home" class="page active">
+            <h1>One Platform. One Campus.</h1>
+            <h2>Everything Connected.</h2>
+            <p>Welcome to FOMO — Find Out More Often.</p>
+
+            <div class="hero">
+                <h2>Don't miss out on campus life!</h2>
+                <p>Discover events, connect with students, share resources and explore opportunities.</p>
+                <button onclick="showPage('events')">Explore Events</button>
+            </div>
+
+            <div class="stats">
+                <div><h2>08</h2><p>Upcoming Events</p></div>
+                <div><h2>24</h2><p>Active Discussions</p></div>
+                <div><h2>16</h2><p>Items Recovered</p></div>
+                <div><h2>1.2K</h2><p>Students Connected</p></div>
+            </div>
+        </section>
+
+        <section id="community" class="page">
+            <h1>Student Community</h1>
+            <p>Connect with people who share your interests.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Google Developer Group</h3>
+                    <p>Explore technology and development.</p>
+                    <button onclick="join(this)">Join Community</button>
+                </div>
+                <div class="card">
+                    <h3>Binary Club</h3>
+                    <p>Coding, DSA and hackathons.</p>
+                    <button onclick="join(this)">Join Community</button>
+                </div>
+                <div class="card">
+                    <h3>Creative Studio</h3>
+                    <p>Design, photography and creativity.</p>
+                    <button onclick="join(this)">Join Community</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="discussions" class="page">
+            <h1>Discussions & Posts</h1>
+            <p>Share questions, ideas and campus updates.</p>
+            <textarea id="postText" placeholder="What's on your mind?"></textarea>
+            <button onclick="addPost()">Publish Post</button>
+            <div id="postList"></div>
+        </section>
+
+        <section id="marketplace" class="page">
+            <h1>Campus Marketplace</h1>
+            <p>Buy, sell and exchange items within campus.</p>
+            <input id="itemName" placeholder="Item name">
+            <input id="itemPrice" placeholder="Price in ₹" type="number">
+            <button onclick="addItem()">List Item</button>
+            <div id="itemList"></div>
+        </section>
+
+        <section id="lost" class="page">
+            <h1>Lost & Found</h1>
+            <p>Help your fellow students find their belongings.</p>
+            <input id="lostItem" placeholder="Item name">
+            <input id="lostPlace" placeholder="Location">
+            <select id="lostType">
+                <option>Lost</option>
+                <option>Found</option>
+            </select>
+            <button onclick="reportItem()">Submit Report</button>
+            <div id="lostList"></div>
+        </section>
+
+        <section id="events" class="page">
+            <h1>Events & Activities</h1>
+            <p>Stay updated with everything happening at RKGIT.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Design-a-thon</h3>
+                    <p>Creative design challenge.</p>
+                    <button onclick="interest(this)">Interested</button>
+                </div>
+                <div class="card">
+                    <h3>Binary Hacks</h3>
+                    <p>Build, innovate and collaborate.</p>
+                    <button onclick="interest(this)">Interested</button>
+                </div>
+                <div class="card">
+                    <h3>Tech Workshop</h3>
+                    <p>Learn new technologies.</p>
+                    <button onclick="interest(this)">Interested</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTES & RESOURCES SECTION -->
+        <section id="resources" class="page">
+            <h1>Notes & Resources</h1>
+            <p>Explore useful learning materials and video tutorials.</p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>📚 Data Structures</h3>
+                    <p>Learn data structures and algorithms through video lectures.</p>
+                    <a href="https://youtube.com/playlist?list=PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT&si=oK7ZayVmaxO_Fb96"
+                       target="_blank" rel="noopener noreferrer">
+                        ▶ Watch Tutorials
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3>🐍 Python Programming</h3>
+                    <p>Learn Python from basics to advanced concepts.</p>
+                    <a href="https://youtu.be/UrsmFxEIp5k?si=rmWSs5eDwPPhBYfo"
+                       target="_blank" rel="noopener noreferrer">
+                        ▶ Watch Tutorials
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3>💻 Web Development</h3>
+                    <p>Explore HTML, CSS and JavaScript tutorials.</p>
+                    <a href="https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&si=ULF9JmbsDDzPqs3E"
+                       target="_blank" rel="noopener noreferrer">
+                        ▶ Watch Tutorials
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="teams" class="page">
+            <h1>Find Teammates</h1>
+            <p>Find people for projects and hackathons.</p>
+            <div class="card">
+                <h3>Looking for a Frontend Developer</h3>
+                <p>Skills: HTML, CSS and JavaScript</p>
+                <button onclick="interest(this)">I'm Interested</button>
+            </div>
+        </section>
+
+        <section id="seniors" class="page">
+            <h1>Ask Seniors</h1>
+            <p>Get guidance from experienced students.</p>
+            <textarea id="questionText" placeholder="Ask your question..."></textarea>
+            <button onclick="askQuestion()">Submit Question</button>
+            <div id="questionList"></div>
+        </section>
+
+        <footer>FOMO © 2026 | Made for RKGIT Students</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
